@@ -10,7 +10,53 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="logo.webp" type="image/webp">
-<noscript><style>.loader{display:none!important} body.is-loading{overflow:auto!important}</style></noscript>
+<noscript><style>.loader{display:none!important} body.is-loading{overflow:auto!important}
+  /* ---------- LEORUS CREATIVE STUDIO ---------- */
+  :root{--bg:#090711;--bg-raise:#100d1d;--bg-raise-2:#171128;--magenta:#a855f7;--violet:#7c3aed;--cyan:#22d3ee;--text-hi:#f7f4ff;--text-mute:#b8b0ca;--text-dim:#817995;--hair:rgba(222,205,255,.12);--hair-strong:rgba(222,205,255,.22)}
+  body{background:radial-gradient(ellipse at 50% -15%,rgba(124,58,237,.18),transparent 45%),var(--bg)}
+  .nav{background:rgba(9,7,17,.86);border-color:var(--hair)}
+  .nav-links a:hover{background:rgba(168,85,247,.14)}
+  .nav-links a.nav-cta,.btn-primary{background:linear-gradient(120deg,#a855f7,#6d28d9);box-shadow:0 12px 34px -14px rgba(168,85,247,.8)}
+  .hero{padding-top:82px;padding-bottom:100px}
+  .hero-mark{width:clamp(150px,22vw,230px);margin-bottom:24px}
+  .hero::before{background:radial-gradient(closest-side,rgba(168,85,247,.22),transparent)}
+  .hero-tag{background:rgba(168,85,247,.09)}
+  .hero-tag i{background:#c084fc;box-shadow:0 0 12px #a855f7}
+  .hero h1 em{background:linear-gradient(100deg,#e9d5ff,#a855f7 55%,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .seam{background:linear-gradient(115deg,transparent 48%,var(--bg-raise) 48.6%)}
+  .band{background:var(--bg-raise);padding:88px 0}
+  .band-after{background:#0c0916}
+  .apps{background:#0c0916;padding:88px 0}
+  .studio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+  .studio-card{padding:30px;border:1px solid var(--hair);border-top:2px solid #a855f7;background:linear-gradient(145deg,rgba(168,85,247,.12),rgba(18,13,31,.9) 55%);border-radius:8px 24px 8px 8px;min-height:230px}
+  .studio-card:nth-child(2){border-top-color:#22d3ee}
+  .studio-card:nth-child(3){border-top-color:#f472b6}
+  .studio-card:nth-child(4){border-top-color:#818cf8}
+  .studio-icon{font-size:28px;margin-bottom:22px;color:#d8b4fe}
+  .studio-card h3{font-size:23px;margin-bottom:10px}
+  .studio-card p,.portfolio-note{color:var(--text-mute);font-size:14.5px;line-height:1.7}
+  .studio-kicker{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:#c4b5fd;margin-bottom:10px;display:block}
+  .portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .portfolio-card{min-height:180px;padding:24px;border:1px solid var(--hair);border-radius:14px;background:linear-gradient(145deg,#1a1230,#100d1d);display:flex;flex-direction:column;justify-content:space-between}
+  .portfolio-card span{font-size:12px;color:#c4b5fd;text-transform:uppercase;letter-spacing:.1em}
+  .portfolio-card strong{font:600 22px 'Space Grotesk',sans-serif}
+  .process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+  .process-card{padding:22px;border:1px solid var(--hair);border-radius:14px;background:#100d1d}
+  .process-card b{display:block;font:700 34px 'Space Grotesk',sans-serif;color:#c084fc;margin-bottom:16px}
+  .product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+  .product-card{padding:22px;border:1px solid var(--hair);border-radius:14px;background:#100d1d}
+  .product-card h3{font-size:19px;margin-bottom:8px}
+  .product-card p{font-size:13.5px;line-height:1.6;color:var(--text-mute)}
+  .contact-panel{padding:clamp(28px,6vw,56px);text-align:center;border:1px solid rgba(192,132,252,.25);border-radius:22px;background:radial-gradient(ellipse at 50% 0,rgba(124,58,237,.2),transparent 65%),#100d1d}
+  .contact-panel h2{font-size:clamp(28px,5vw,44px);margin-bottom:14px}
+  .contact-panel p{max-width:600px;margin:0 auto;color:var(--text-mute);line-height:1.7}
+  .footer{background:#090711;padding-top:60px}
+  .foot-quote{font-style:normal}
+  .foot-links a:hover{color:#c084fc}
+  @media(max-width:860px){.portfolio-grid{grid-template-columns:1fr 1fr}.process-grid,.product-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.studio-grid,.portfolio-grid,.process-grid,.product-grid{grid-template-columns:1fr}.hero{padding-top:54px}.studio-card{min-height:0}.nav-links a{padding:8px}.nav-brand span{font-size:11px}}
+
+</style></noscript>
 <style>
   :root{
     --bg: #0a0a0c;
@@ -493,289 +539,77 @@
   }
 </style>
 </head>
-<body class="is-loading">
 
-<div id="loader" class="loader" aria-hidden="true">
-  <div class="loader-inner">
-    <img class="loader-logo engraved" src="logo.webp" alt="">
-    <img class="loader-logo color" src="logo.webp" alt="Leorus Tech">
-  </div>
-</div>
-
+<body>
 <header class="nav" id="top">
-  <a class="nav-brand" href="#top" aria-label="Leorus Tech home"><img src="favicon.png" alt="" width="30" height="30"><span>LEORUS TECH</span></a>
-  <nav class="nav-links" aria-label="Sections">
-    <a href="#apps">Apps</a>
-    <a class="opt" href="#why">Why us</a>
-    <a class="opt" href="#install">Install</a>
-    <a class="opt" href="#faq">FAQ</a>
-    <a class="nav-cta" href="#contact">Contact</a>
+  <a class="nav-brand" href="#top"><img src="favicon.png" alt="" width="30" height="30"><span>LEORUS TECH</span></a>
+  <nav class="nav-links" aria-label="Main navigation">
+    <a href="#services">Services</a><a class="opt" href="#work">Our work</a><a class="opt" href="#products">Products</a><a class="nav-cta" href="#contact">Let's talk</a>
   </nav>
 </header>
-
 <section class="hero wrap">
-  <div class="hero-mark">
-    <img class="eng" src="logo.webp" alt="" aria-hidden="true">
-    <img class="col" src="logo.webp" alt="Leorus Tech logo">
-  </div>
-  <span class="hero-tag"><i></i>Mobile apps &amp; software</span>
-  <h1>Smart apps for the <em>everyday work</em> that never stops.</h1>
-  <p class="sub">Leorus Tech designs and builds fast, focused mobile apps for business, money, learning and daily life — with more on the way.</p>
-  <div class="hero-links">
-    <a class="btn-primary" href="#apps">Explore our apps</a>
-    <a class="btn-ghost" href="#contact">Get in touch</a>
-  </div>
+  <div class="hero-mark"><img class="col" src="logo.webp" alt="Leorus Tech"></div>
+  <span class="hero-tag"><i></i>Creative studio · Digital solutions</span>
+  <h1>We create. We design. <em>We build.</em></h1>
+  <p class="sub">From scroll-stopping advertisements and videos to modern websites and mobile apps, we turn business ideas into digital experiences.</p>
+  <div class="hero-links"><a class="btn-primary" href="#services">Explore our services</a><a class="btn-ghost" href="#contact">Start a project</a></div>
 </section>
-
 <div class="seam"></div>
-
-<section id="why" class="band">
+<section id="services" class="band">
   <div class="wrap">
-    <div class="apps-head">
-      <span class="eyebrow">Why Leorus Tech</span>
-      <h2>Built small, on purpose.</h2>
-    </div>
-    <div class="tiles">
-      <article class="tile lit">
-        <div class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></div>
-        <h3>One job per app</h3>
-        <p>Every app does a single thing and does it properly — no bloated dashboard to learn.</p>
-      </article>
-      <article class="tile lit">
-        <div class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg></div>
-        <h3>Made for real errands</h3>
-        <p>Billing, panchang, money and classes: the everyday admin your day actually runs on.</p>
-      </article>
-      <article class="tile lit">
-        <div class="tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg></div>
-        <h3>Straight to your phone</h3>
-        <p>Download the APK right from this page and install it on your Android phone.</p>
-      </article>
+    <div class="apps-head"><span class="eyebrow">What we do</span><h2>Creative ideas meet practical technology.</h2></div>
+    <div class="studio-grid">
+      <article class="studio-card"><div class="studio-icon">✳</div><span class="studio-kicker">01 · Design</span><h3>Advertisement Poster Creation</h3><p>Promotional posters, social media creatives, festival campaigns, product ads, offer banners and brand graphics that make people pause and look.</p></article>
+      <article class="studio-card"><div class="studio-icon">▶</div><span class="studio-kicker">02 · Motion</span><h3>Video Creation</h3><p>Business promos, product videos, social media reels, ad films, motion graphics and polished video editing for your next campaign.</p></article>
+      <article class="studio-card"><div class="studio-icon">⌘</div><span class="studio-kicker">03 · Web</span><h3>Website Development</h3><p>Business websites, landing pages, portfolios and online stores. Responsive, clear and built to turn visitors into enquiries.</p></article>
+      <article class="studio-card"><div class="studio-icon">▣</div><span class="studio-kicker">04 · Apps</span><h3>Mobile App Development</h3><p>Android apps and custom business applications designed around real workflows, useful features and a smooth user experience.</p></article>
     </div>
   </div>
 </section>
-
-<section id="apps" class="apps">
+<section id="work" class="band band-after">
   <div class="wrap">
-    <div class="apps-head">
-      <span class="eyebrow">Our apps</span>
-      <h2>Focused apps, each built to do one job really well.</h2>
-    </div>
-
-    <div class="app-grid">
-    <div class="app-row left app-magenta">
-      <article class="app-card app-magenta">
-        <span class="shine"></span>
-        <div class="app-top">
-          <div class="app-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></div>
-          <span class="app-category">Billing &amp; invoicing</span>
-        </div>
-        <div class="app-name">Billbook</div>
-        <p class="app-tag">Invoices and bills, out the door in seconds.</p>
-        <ul class="app-features">
-          <li>Create and send invoices from your phone</li>
-          <li>Track paid, pending and overdue at a glance</li>
-          <li>Built for shops, freelancers and small businesses</li>
-        </ul>
-        <div class="app-foot">
-          <span class="app-meta"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 9h10v8a1 1 0 0 1-1 1h-1v3a1.2 1.2 0 0 1-2.4 0v-3h-1.2v3A1.2 1.2 0 0 1 9 21v-3H8a1 1 0 0 1-1-1zM5.2 9.4a1.2 1.2 0 0 1 2.4 0V15a1.2 1.2 0 0 1-2.4 0zm11.2 0a1.2 1.2 0 0 1 2.4 0V15a1.2 1.2 0 0 1-2.4 0zM7.2 8a5 5 0 0 1 9.6 0z"/></svg>Android · direct APK</span>
-          <a class="app-status" href="https://saimedicalgroup.com/leorus/bill_book/apk/base.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download APK</a>
-        </div>
-      </article>
-    </div>
-
-    <div class="app-row right app-violet">
-      <article class="app-card app-violet">
-        <span class="shine"></span>
-        <div class="app-top">
-          <div class="app-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/><circle cx="12" cy="15" r="2"/></svg></div>
-          <span class="app-category">Panchang &amp; rituals</span>
-        </div>
-        <div class="app-name">Vedic Diary</div>
-        <p class="app-tag">Your day, read against the panchang.</p>
-        <ul class="app-features">
-          <li>Daily tithi, nakshatra and muhurat at a glance</li>
-          <li>Reminders for auspicious timings and fasts</li>
-          <li>Follows the Vedic calendar, not just the Gregorian one</li>
-        </ul>
-        <div class="app-foot">
-          <span class="app-meta"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 9h10v8a1 1 0 0 1-1 1h-1v3a1.2 1.2 0 0 1-2.4 0v-3h-1.2v3A1.2 1.2 0 0 1 9 21v-3H8a1 1 0 0 1-1-1zM5.2 9.4a1.2 1.2 0 0 1 2.4 0V15a1.2 1.2 0 0 1-2.4 0zm11.2 0a1.2 1.2 0 0 1 2.4 0V15a1.2 1.2 0 0 1-2.4 0zM7.2 8a5 5 0 0 1 9.6 0z"/></svg>Android · direct APK</span>
-          <a class="app-status" href="https://saimedicalgroup.com/leorus/vedic_diary/apk/base.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download APK</a>
-        </div>
-      </article>
-    </div>
-
-    <div class="app-row left app-azure">
-      <article class="app-card app-azure">
-        <span class="shine"></span>
-        <div class="app-top">
-          <div class="app-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h15a3 3 0 0 1 3 3v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 7l12-3v3"/><circle cx="17" cy="14" r="1"/></svg></div>
-          <span class="app-category">Personal finance</span>
-        </div>
-        <div class="app-name">Moneylog</div>
-        <p class="app-tag">Every rupee, logged the moment it moves.</p>
-        <ul class="app-features">
-          <li>Quick entry for income and expenses</li>
-          <li>Categories and monthly totals, no spreadsheet needed</li>
-          <li>See where your money actually goes</li>
-        </ul>
-        <div class="app-foot">
-          <span class="app-meta"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 9h10v8a1 1 0 0 1-1 1h-1v3a1.2 1.2 0 0 1-2.4 0v-3h-1.2v3A1.2 1.2 0 0 1 9 21v-3H8a1 1 0 0 1-1-1zM5.2 9.4a1.2 1.2 0 0 1 2.4 0V15a1.2 1.2 0 0 1-2.4 0zm11.2 0a1.2 1.2 0 0 1 2.4 0V15a1.2 1.2 0 0 1-2.4 0zM7.2 8a5 5 0 0 1 9.6 0z"/></svg>Android · direct APK</span>
-          <a class="app-status" href="https://saimedicalgroup.com/leorus/moneylog/apk/base.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download APK</a>
-        </div>
-      </article>
-    </div>
-
-    <div class="app-row right app-cyan">
-      <article class="app-card app-cyan">
-        <span class="shine"></span>
-        <div class="app-top">
-          <div class="app-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/></svg></div>
-          <span class="app-category">Tutoring &amp; classes</span>
-        </div>
-        <div class="app-name">TutorManager</div>
-        <p class="app-tag">Students, schedules and fees — one screen.</p>
-        <ul class="app-features">
-          <li>Track class schedules and attendance by batch</li>
-          <li>Keep fee payments and dues in view</li>
-          <li>Built for tutors juggling more than one class</li>
-        </ul>
-        <div class="app-foot">
-          <span class="app-meta"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 9h10v8a1 1 0 0 1-1 1h-1v3a1.2 1.2 0 0 1-2.4 0v-3h-1.2v3A1.2 1.2 0 0 1 9 21v-3H8a1 1 0 0 1-1-1zM5.2 9.4a1.2 1.2 0 0 1 2.4 0V15a1.2 1.2 0 0 1-2.4 0zm11.2 0a1.2 1.2 0 0 1 2.4 0V15a1.2 1.2 0 0 1-2.4 0zM7.2 8a5 5 0 0 1 9.6 0z"/></svg>Android · direct APK</span>
-          <a class="app-status" href="https://saimedicalgroup.com/leorus/tutormanager/apk/base.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download APK</a>
-        </div>
-      </article>
-    </div>
+    <div class="apps-head"><span class="eyebrow">Our capabilities</span><h2>One creative partner, from first idea to final launch.</h2><p class="portfolio-note">A selection of the work we can create for your business. Add project screenshots and live examples here as your portfolio grows.</p></div>
+    <div class="portfolio-grid">
+      <article class="portfolio-card"><span>Social media design</span><strong>Campaign creatives</strong></article>
+      <article class="portfolio-card"><span>Video production</span><strong>Reels & promo films</strong></article>
+      <article class="portfolio-card"><span>Web experiences</span><strong>Business websites</strong></article>
     </div>
   </div>
 </section>
-
-<section id="install" class="band band-after">
+<section class="band">
   <div class="wrap">
-    <div class="apps-head">
-      <span class="eyebrow">How to install</span>
-      <h2>Up and running in three steps.</h2>
-    </div>
-    <ol class="steps">
-      <li class="step lit"><span class="step-n">01</span><h3>Download</h3><p>Tap <strong>Download APK</strong> on the app you want.</p></li>
-      <li class="step lit"><span class="step-n">02</span><h3>Allow the install</h3><p>Open the downloaded file. If Android asks, allow installs from your browser — this is normal for apps outside the Play Store.</p></li>
-      <li class="step lit"><span class="step-n">03</span><h3>Open and use</h3><p>Finish the install and open the app from your home screen.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section id="faq" class="band band-after">
-  <div class="wrap faq-wrap">
-    <div class="apps-head">
-      <span class="eyebrow">FAQ</span>
-      <h2>Quick answers.</h2>
-    </div>
-    <div class="faq">
-      <details class="faq-item lit"><summary>Which phones do the apps run on?</summary><p>The apps are currently built for Android phones.</p></details>
-      <details class="faq-item lit"><summary>Why a direct APK download?</summary><p>For now the apps are distributed as direct APK downloads from this page, so you can install them without waiting for a store listing.</p></details>
-      <details class="faq-item lit"><summary>Android shows a warning when I install. Is that normal?</summary><p>Yes. Android warns about any app installed from outside the Play Store. Follow the three steps above and allow the install from your browser when asked.</p></details>
-      <details class="faq-item lit"><summary>Is there an iPhone version?</summary><p>Not at the moment — the apps listed on this page are Android only.</p></details>
-      <details class="faq-item lit"><summary>Will you add more apps?</summary><p>Yes. New apps are added to this page as they are ready.</p></details>
+    <div class="apps-head"><span class="eyebrow">How we work</span><h2>A simple process. No unnecessary complexity.</h2></div>
+    <div class="process-grid">
+      <article class="process-card"><b>01</b><h3>Discover</h3><p class="portfolio-note">We understand your business, audience and goals.</p></article>
+      <article class="process-card"><b>02</b><h3>Plan</h3><p class="portfolio-note">We shape the idea, scope and creative direction.</p></article>
+      <article class="process-card"><b>03</b><h3>Create</h3><p class="portfolio-note">We design, develop, edit and refine the work.</p></article>
+      <article class="process-card"><b>04</b><h3>Deliver</h3><p class="portfolio-note">You review the result and get the finished files or launch.</p></article>
     </div>
   </div>
 </section>
-
-<footer class="footer" id="contact">
+<section id="products" class="band band-after">
   <div class="wrap">
-    <div class="foot-mark"><img class="eng" src="logo.webp" alt="" aria-hidden="true"><img class="col" src="logo.webp" alt="Leorus Tech"></div>
-    <blockquote class="foot-quote">Small, focused apps for the parts of your day admin quietly runs.</blockquote>
-    <div class="foot-contact" id="foot-contact" hidden></div>
-    <nav class="foot-links" aria-label="Footer">
-      <a href="#apps">Apps</a><a href="#install">Install</a><a href="#faq">FAQ</a><a href="#top">Back to top</a>
-    </nav>
-    <div class="foot-bottom">
-      <span>© 2026 Leorus Tech</span>
+    <div class="apps-head"><span class="eyebrow">Built by Leorus Tech</span><h2>Our own digital products.</h2><p class="portfolio-note">Alongside client projects, we build focused apps that solve everyday problems.</p></div>
+    <div class="product-grid">
+      <article class="product-card"><h3>Billbook</h3><p>Simple billing and invoicing for small businesses.</p></article>
+      <article class="product-card"><h3>Vedic Diary</h3><p>Panchang, rituals and daily Vedic calendar information.</p></article>
+      <article class="product-card"><h3>Moneylog</h3><p>A straightforward way to track income and expenses.</p></article>
+      <article class="product-card"><h3>TutorManager</h3><p>Class, student, attendance and fee management.</p></article>
     </div>
   </div>
+</section>
+<section id="contact" class="band">
+  <div class="wrap"><div class="contact-panel"><span class="studio-kicker">Have a project in mind?</span><h2>Let's make something that moves your business forward.</h2><p>Tell us what you want to create. Whether it starts with a poster, a video, a website or an app, Leorus Tech can help shape the next step.</p></div></div>
+</section>
+<footer class="footer">
+  <div class="wrap"><div class="foot-mark"><img class="col" src="logo.webp" alt="Leorus Tech"></div><blockquote class="foot-quote">Creative thinking. Useful technology. Work that gets noticed.</blockquote><nav class="foot-links" aria-label="Footer"><a href="#services">Services</a><a href="#work">Our work</a><a href="#products">Products</a><a href="#top">Back to top</a></nav><div class="foot-bottom"><span>© 2026 Leorus Tech</span></div></div>
 </footer>
-
 <script>
-  (function(){
-    // scroll-driven look: --p (0..1) is highest when a card sits around the middle of the screen
-    var cards = document.querySelectorAll('.app-row, .lit');
-    var ticking = false;
-    function update(){
-      ticking = false;
-      var vh = window.innerHeight || document.documentElement.clientHeight;
-      cards.forEach(function(el){
-        var r = el.getBoundingClientRect();
-        var d = Math.abs((r.top + r.height / 2) - vh / 2) / vh;
-        var p = Math.min(1, Math.max(0, 1 - (d - 0.12) / 0.33));
-        p = p * p * (3 - 2 * p);
-        el.style.setProperty('--p', p.toFixed(3));
-      });
-      var sm = function(x){ x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
-      var hero = document.querySelector('.hero');
-      if (hero) hero.style.setProperty('--p', sm((hero.getBoundingClientRect().bottom - vh * 0.15) / (vh * 0.6)).toFixed(3));
-      var foot = document.querySelector('.footer');
-      if (foot) { var fr = foot.getBoundingClientRect(); foot.style.setProperty('--p', sm((vh - fr.top) / (Math.min(fr.height, vh) * 0.9)).toFixed(3)); }
-    }
-    function req(){ if (!ticking) { ticking = true; requestAnimationFrame(update); } }
-    window.addEventListener('scroll', req, {passive:true});
-    window.addEventListener('resize', req);
-    update();
-  })();
-  (function(){
-    // Fill these in to show contact buttons in the footer (leave empty to hide them).
-    var CONTACT = { email: '', whatsapp: '' };   // whatsapp: digits only, with country code, e.g. '911234567890'
-    var box = document.getElementById('foot-contact');
-    var html = '';
-    if (CONTACT.email) html += '<a class="btn-primary" href="mailto:' + CONTACT.email + '">Email us</a>';
-    if (CONTACT.whatsapp) html += '<a class="btn-ghost" href="https://wa.me/' + CONTACT.whatsapp + '">WhatsApp</a>';
-    if (html) { box.innerHTML = html; box.hidden = false; }
-    else { ['.hero-links .btn-ghost', '.nav-cta'].forEach(function(q){ var el = document.querySelector(q); if (el) el.style.display = 'none'; }); }
-  })();
-  (function(){
-    var rows = document.querySelectorAll('.app-row');
-    if (!('IntersectionObserver' in window)) { document.documentElement.classList.add('no-io'); return; }
-    var io = new IntersectionObserver(function(es){
-      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('is-in'); io.unobserve(e.target); } });
-    }, {threshold:.15});
-    rows.forEach(function(r,i){ r.style.transitionDelay = (i%2)*0.12+'s'; io.observe(r); });
-  })();
-  (function(){
-    var loader = document.getElementById('loader');
-    var MIN_MS = 5000;   // time the colorize sequence needs once the logo is visible
-    var MAX_WAIT = 10000; // never block the page longer than this waiting for the logo
-    var imgs = Array.prototype.slice.call(loader.querySelectorAll('img'));
-    var readyAt = 0, pageLoaded = false, finished = false;
-
-    function finish(){
-      if (finished || !readyAt || !pageLoaded) return;
-      var wait = Math.max(0, MIN_MS - (Date.now() - readyAt));
-      finished = true;
-      setTimeout(function(){
-        loader.classList.add('is-hidden');
-        document.body.classList.remove('is-loading');
-      }, wait);
-    }
-    function ready(){
-      if (readyAt) return;
-      readyAt = Date.now();
-      loader.classList.add('is-ready'); // starts the engraved -> colour sequence
-      finish();
-    }
-    function imgDone(img){
-      return new Promise(function(res){
-        if (img.complete && img.naturalWidth) return res();
-        img.addEventListener('load', res);
-        img.addEventListener('error', res);
-      });
-    }
-    Promise.all(imgs.map(imgDone)).then(function(){
-      return Promise.all(imgs.map(function(i){ return i.decode ? i.decode().catch(function(){}) : 0; }));
-    }).then(ready);
-    setTimeout(ready, MAX_WAIT);
-
-    if (document.readyState === 'complete') { pageLoaded = true; finish(); }
-    else window.addEventListener('load', function(){ pageLoaded = true; finish(); });
-  })();
+(function(){
+  var nodes=document.querySelectorAll('.studio-card,.portfolio-card,.process-card,.product-card,.contact-panel');
+  if(!('IntersectionObserver' in window)){nodes.forEach(function(n){n.style.opacity=1});return;}
+  var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.style.opacity=1;e.target.style.transform='translateY(0)';io.unobserve(e.target)}})},{threshold:.12});
+  nodes.forEach(function(n){n.style.opacity=0;n.style.transform='translateY(18px)';n.style.transition='opacity .6s ease,transform .6s ease';io.observe(n)});
+})();
 </script>
-
 </body>
-</html>
