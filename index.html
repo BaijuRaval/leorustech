@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Leorus Tech</title>
-<link rel="icon" type="image/png" href="favicon.png">
-<meta name="theme-color" content="#0a0a0c">
+<title>DEBRIX Studio | Creative & Digital Solutions</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%23080514%22/%3E%3Ctext x=%225%22 y=%2245%22 font-size=%2240%22 font-weight=%22900%22 fill=%22%23d52ad2%22%3EDB%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#080514"><meta name="description" content="DEBRIX Studio creates bold advertisements, videos, websites and mobile apps. Create. Captivate. Convert.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -55,6 +55,54 @@
   .foot-links a:hover{color:#c084fc}
   @media(max-width:860px){.portfolio-grid{grid-template-columns:1fr 1fr}.process-grid,.product-grid{grid-template-columns:1fr 1fr}}
   @media(max-width:560px){.studio-grid,.portfolio-grid,.process-grid,.product-grid{grid-template-columns:1fr}.hero{padding-top:54px}.studio-card{min-height:0}.nav-links a{padding:8px}.nav-brand span{font-size:11px}}
+
+
+/* ===== DEBRIX STUDIO identity system ===== */
+:root{--bg:#080514;--bg-raise:#100a20;--bg-raise-2:#19102d;--hair:rgba(214,190,255,.14);--hair-strong:rgba(230,208,255,.28);--text-hi:#fffaff;--text-mute:#c0b5d0;--text-dim:#8f829f;--magenta:#e52acb;--magenta-soft:rgba(229,42,203,.14);--violet:#7028f4;--violet-soft:rgba(112,40,244,.16);--azure:#ffad19;--azure-soft:rgba(255,173,25,.13);--cyan:#ff4b70;--cyan-soft:rgba(255,75,112,.13)}
+body{background:radial-gradient(ellipse at 50% -18%,rgba(118,39,244,.22),transparent 48%),radial-gradient(ellipse at 95% 38%,rgba(226,35,190,.08),transparent 38%),var(--bg)}
+.nav{background:rgba(8,5,20,.88);border-bottom:1px solid var(--hair);backdrop-filter:blur(18px)}
+.nav-brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;letter-spacing:.11em}
+.nav-brand>span:last-child{font:700 15px 'Space Grotesk';color:#fff}
+.nav-brand i{font-style:normal;color:#e64cc9;font-size:10px;letter-spacing:.2em;margin-left:4px}
+.nav-monogram{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font:900 14px 'Space Grotesk';color:#fff;background:linear-gradient(135deg,#7028f4,#e52acb 55%,#ffad19);box-shadow:0 0 22px rgba(198,43,220,.35)}
+.nav-links a.nav-cta,.btn-primary{background:linear-gradient(110deg,#7028f4,#e52acb 58%,#ff9e19);box-shadow:0 12px 34px -14px rgba(207,45,219,.75);color:#fff}
+.hero{padding-top:76px}
+.hero-mark{width:min(100%,520px);margin:0 auto 26px;opacity:1;animation:rise .9s cubic-bezier(.2,.7,.3,1) forwards}
+.brand-lockup{text-align:center}
+.debrx-symbol{display:block;width:min(100%,340px);height:auto;margin:0 auto 8px;filter:drop-shadow(0 0 28px rgba(205,39,219,.25))}
+.brand-word{font:700 clamp(36px,7vw,68px)/.98 'Space Grotesk';letter-spacing:.12em;color:#fff}
+.brand-word span{display:block;margin-top:12px;font:500 16px 'Space Grotesk';letter-spacing:.72em;padding-left:.72em;background:linear-gradient(90deg,#e52acb,#ff4b70,#ffad19);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand-tagline{margin-top:15px;font:500 10px 'Inter';letter-spacing:.36em;color:#e7ddeb}
+.foot-mark{width:min(100%,300px);margin:0 auto 30px}
+.foot-mark .debrx-symbol{width:150px}
+.foot-mark .brand-word{font-size:32px}
+.foot-mark .brand-word span{font-size:10px;margin-top:6px}
+.foot-mark .brand-tagline{font-size:7px;margin-top:8px}
+.hero::before{background:radial-gradient(closest-side,rgba(183,48,240,.24),transparent)}
+.hero-tag{background:rgba(207,45,219,.09);border-color:rgba(226,173,255,.24)}
+.hero-tag i{background:#ffad19;box-shadow:0 0 14px #ffad19}
+.hero h1 em{background:linear-gradient(100deg,#f3d7ff,#e52acb 45%,#ffad19);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn-primary{border-radius:999px}
+.btn-ghost{border-radius:999px}
+.seam{background:linear-gradient(115deg,transparent 48%,var(--bg-raise) 48.6%)}
+.band{background:var(--bg-raise)}
+.band-after,.apps{background:#0b0718}
+.studio-card,.process-card,.product-card{background:linear-gradient(145deg,rgba(112,40,244,.13),rgba(16,10,32,.96) 58%);border-color:var(--hair);box-shadow:0 18px 48px rgba(0,0,0,.16)}
+.studio-card{border-top-color:#a43cf3}
+.studio-card:nth-child(2){border-top-color:#e52acb}.studio-card:nth-child(3){border-top-color:#ff4b70}.studio-card:nth-child(4){border-top-color:#ffad19}
+.studio-icon,.studio-kicker,.portfolio-card>span{color:#e6a8ff}
+.portfolio-card{background:linear-gradient(145deg,#21113b,#100a20);border-color:var(--hair)}
+.portfolio-poster-art{background:linear-gradient(135deg,#ffb02e,#f64a83 55%,#7826db)}
+.portfolio-film-art{background:radial-gradient(circle at 50% 42%,#a52ce2,#25123f 58%,#100a20)}
+.film-sphere{background:linear-gradient(135deg,#ffad19,#e52acb 65%,#7028f4);box-shadow:0 0 50px rgba(221,42,205,.5)}
+.site-hero em{color:#a044df}
+.contact-panel{border-color:rgba(224,71,217,.3);background:radial-gradient(ellipse at 50% 0,rgba(112,40,244,.24),transparent 65%),#100a20}
+.footer{background:#080514}
+.foot-links a:hover{color:#ffad19}
+.product-mark{box-shadow:0 8px 26px rgba(0,0,0,.3)}
+.app-row.is-in{filter:drop-shadow(0 22px 34px rgba(190,44,222,calc(.32 * var(--p, 0))))}
+.app-name{text-shadow:0 0 20px rgba(229,42,203,calc(.45 * var(--p)))}
+@media(max-width:560px){.nav-brand>span:last-child{font-size:12px}.brand-word{letter-spacing:.08em}.brand-word span{letter-spacing:.52em}.brand-tagline{letter-spacing:.2em}}
 
 </style></noscript>
 <style>
@@ -638,13 +686,13 @@ body{background:radial-gradient(ellipse at 50% -10%,rgba(124,58,237,.2),transpar
 
 <body>
 <header class="nav" id="top">
-  <a class="nav-brand" href="#top"><img src="favicon.png" alt="" width="30" height="30"><span>LEORUS TECH</span></a>
+  <a class="nav-brand" href="#top"><span class="nav-monogram">DB</span><span>DEBRIX <i>STUDIO</i></span></a>
   <nav class="nav-links" aria-label="Main navigation">
     <a href="#services">Services</a><a class="opt" href="#work">Our work</a><a class="opt" href="#products">Products</a><a class="nav-cta" href="#contact">Let's talk</a>
   </nav>
 </header>
 <section class="hero wrap">
-  <div class="hero-mark"><img class="col" src="logo.webp" alt="Leorus Tech"></div>
+  <div class="hero-mark"><div class="brand-lockup"><svg class="debrx-symbol" viewBox="0 0 620 260" role="img" aria-label="DB monogram"><defs><linearGradient id="dbgrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#6424f5"/><stop offset=".48" stop-color="#ec21c8"/><stop offset=".76" stop-color="#ff514b"/><stop offset="1" stop-color="#ffb000"/></linearGradient></defs><path fill="url(#dbgrad)" d="M28 24h180c38 0 61 13 87 40l94 94-94 94c-25 25-49 36-87 36H38l30-186zm92 56-20 142h92c16 0 26-5 39-18l56-56-56-56c-13-13-23-12-39-12z"/><path fill="url(#dbgrad)" d="M352 24h145c61 0 96 34 96 83 0 31-14 54-38 67 31 12 49 37 49 69 0 54-41 85-105 85H322l58-57h113c28 0 42-10 42-30 0-19-14-30-42-30H408l-45-46h130c25 0 38-10 38-29 0-18-13-29-38-29H405z"/></svg><div class="brand-word">DEBRIX<span>STUDIO</span></div><div class="brand-tagline">CREATE. CAPTIVATE. CONVERT.</div></div></div>
   <span class="hero-tag"><i></i>Creative studio · Digital solutions</span>
   <h1>We create. We design. <em>We build.</em></h1>
   <p class="sub">From scroll-stopping advertisements and videos to modern websites and mobile apps, we turn business ideas into digital experiences.</p>
@@ -703,7 +751,7 @@ body{background:radial-gradient(ellipse at 50% -10%,rgba(124,58,237,.2),transpar
 </section>
 <section id="products" class="band band-after">
   <div class="wrap">
-    <div class="apps-head"><span class="eyebrow">Built by Leorus Tech</span><h2>Our own digital products.</h2><p class="portfolio-note">Alongside client projects, we build focused apps that solve everyday problems.</p></div>
+    <div class="apps-head"><span class="eyebrow">Built by DEBRIX Studio</span><h2>Our own digital products.</h2><p class="portfolio-note">Alongside client projects, we build focused apps that solve everyday problems.</p></div>
     <div class="product-grid">
       <article class="product-card"><div class="product-mark mark-bill">B</div><h3>Billbook</h3><p>Simple billing and invoicing for small businesses.</p></article>
       <article class="product-card"><div class="product-mark mark-vedic">ॐ</div><h3>Vedic Diary</h3><p>Panchang, rituals and daily Vedic calendar information.</p></article>
@@ -716,7 +764,7 @@ body{background:radial-gradient(ellipse at 50% -10%,rgba(124,58,237,.2),transpar
   <div class="wrap"><div class="contact-panel"><span class="studio-kicker">Have a project in mind?</span><h2>Let's make something that moves your business forward.</h2><p>Tell us what you want to create. Whether it starts with a poster, a video, a website or an app, Leorus Tech can help shape the next step.</p></div></div>
 </section>
 <footer class="footer">
-  <div class="wrap"><div class="foot-mark"><img class="col" src="logo.webp" alt="Leorus Tech"></div><blockquote class="foot-quote">Creative thinking. Useful technology. Work that gets noticed.</blockquote><nav class="foot-links" aria-label="Footer"><a href="#services">Services</a><a href="#work">Our work</a><a href="#products">Products</a><a href="#top">Back to top</a></nav><div class="foot-bottom"><span>© 2026 Leorus Tech</span></div></div>
+  <div class="wrap"><div class="foot-mark"><div class="brand-lockup"><svg class="debrx-symbol" viewBox="0 0 620 260" role="img" aria-label="DB monogram"><defs><linearGradient id="dbgrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#6424f5"/><stop offset=".48" stop-color="#ec21c8"/><stop offset=".76" stop-color="#ff514b"/><stop offset="1" stop-color="#ffb000"/></linearGradient></defs><path fill="url(#dbgrad)" d="M28 24h180c38 0 61 13 87 40l94 94-94 94c-25 25-49 36-87 36H38l30-186zm92 56-20 142h92c16 0 26-5 39-18l56-56-56-56c-13-13-23-12-39-12z"/><path fill="url(#dbgrad)" d="M352 24h145c61 0 96 34 96 83 0 31-14 54-38 67 31 12 49 37 49 69 0 54-41 85-105 85H322l58-57h113c28 0 42-10 42-30 0-19-14-30-42-30H408l-45-46h130c25 0 38-10 38-29 0-18-13-29-38-29H405z"/></svg><div class="brand-word">DEBRIX<span>STUDIO</span></div><div class="brand-tagline">CREATE. CAPTIVATE. CONVERT.</div></div></div><blockquote class="foot-quote">Creative thinking. Useful technology. Work that gets noticed.</blockquote><nav class="foot-links" aria-label="Footer"><a href="#services">Services</a><a href="#work">Our work</a><a href="#products">Products</a><a href="#top">Back to top</a></nav><div class="foot-bottom"><span>© 2026 Leorus Tech</span></div></div>
 </footer>
 <script>
 (function(){
