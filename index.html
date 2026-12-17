@@ -104,6 +104,18 @@ body{background:radial-gradient(ellipse at 50% -18%,rgba(118,39,244,.22),transpa
 .app-name{text-shadow:0 0 20px rgba(229,42,203,calc(.45 * var(--p)))}
 @media(max-width:560px){.nav-brand>span:last-child{font-size:12px}.brand-word{letter-spacing:.08em}.brand-word span{letter-spacing:.52em}.brand-tagline{letter-spacing:.2em}}
 
+
+/* Final brand-colour pass across legacy components */
+.hero-mark img,.foot-mark img{filter:drop-shadow(0 0 30px rgba(205,39,219,.28))}
+.app-row{--accent:#d63bd4;--accent-soft:rgba(214,59,212,.14)}
+.app-row:nth-child(2){--accent:#ffad19;--accent-soft:rgba(255,173,25,.14)}
+.app-row:nth-child(3){--accent:#a044f4;--accent-soft:rgba(160,68,244,.14)}
+.app-row:nth-child(4){--accent:#ff557b;--accent-soft:rgba(255,85,123,.14)}
+.app-status{color:#fff;background:linear-gradient(110deg,#7028f4,#e52acb 60%,#ffad19)}
+.hero-showcase .showcase-glow{background:radial-gradient(ellipse,rgba(206,39,217,.3),transparent 68%)}
+.showcase-orbit{border-color:rgba(226,173,255,.2)}
+.showcase-label{border-color:rgba(226,173,255,.32);color:#f2d9ff}
+.service-art .art-wave i{background:linear-gradient(#e52acb,#ffad19)}
 </style></noscript>
 <style>
   :root{
@@ -731,7 +743,7 @@ body{background:radial-gradient(ellipse at 50% -10%,rgba(124,58,237,.2),transpar
     <div class="apps-head"><span class="eyebrow">Our capabilities</span><h2>One creative partner, from first idea to final launch.</h2><p class="portfolio-note">A selection of the work we can create for your business. Add project screenshots and live examples here as your portfolio grows.</p></div>
 
     <div class="portfolio-grid visual-portfolio">
-      <article class="portfolio-card portfolio-poster"><div class="portfolio-poster-art"><span>LEORUS / CREATIVE</span><b>THINK<br><em>BIGGER.</em></b><i>MAKE YOUR MARK ↗</i></div><span>01 / SOCIAL MEDIA DESIGN</span><strong>Campaign creatives</strong></article>
+      <article class="portfolio-card portfolio-poster"><div class="portfolio-poster-art"><span>DEBRIX / CREATIVE</span><b>THINK<br><em>BIGGER.</em></b><i>MAKE YOUR MARK ↗</i></div><span>01 / SOCIAL MEDIA DESIGN</span><strong>Campaign creatives</strong></article>
       <article class="portfolio-card portfolio-film"><div class="portfolio-film-art"><div class="film-sphere"></div><div class="film-play">▶</div><span>FRAME 01&nbsp;&nbsp; / &nbsp;&nbsp;MOTION</span></div><span>02 / VIDEO PRODUCTION</span><strong>Reels & promo films</strong></article>
       <article class="portfolio-card portfolio-site"><div class="portfolio-site-art"><div class="site-top"><i></i><i></i><i></i></div><div class="site-hero"><b>YOUR NEXT<br><em>CHAPTER.</em></b><span></span><div></div></div></div><span>03 / WEB EXPERIENCES</span><strong>Business websites</strong></article>
     </div>
@@ -761,10 +773,10 @@ body{background:radial-gradient(ellipse at 50% -10%,rgba(124,58,237,.2),transpar
   </div>
 </section>
 <section id="contact" class="band">
-  <div class="wrap"><div class="contact-panel"><span class="studio-kicker">Have a project in mind?</span><h2>Let's make something that moves your business forward.</h2><p>Tell us what you want to create. Whether it starts with a poster, a video, a website or an app, Leorus Tech can help shape the next step.</p></div></div>
+  <div class="wrap"><div class="contact-panel"><span class="studio-kicker">Have a project in mind?</span><h2>Let's make something that moves your business forward.</h2><p>Tell us what you want to create. Whether it starts with a poster, a video, a website or an app, DEBRIX Studio can help shape the next step.</p></div></div>
 </section>
 <footer class="footer">
-  <div class="wrap"><div class="foot-mark"><div class="brand-lockup"><svg class="debrx-symbol" viewBox="0 0 620 260" role="img" aria-label="DB monogram"><defs><linearGradient id="dbgrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#6424f5"/><stop offset=".48" stop-color="#ec21c8"/><stop offset=".76" stop-color="#ff514b"/><stop offset="1" stop-color="#ffb000"/></linearGradient></defs><path fill="url(#dbgrad)" d="M28 24h180c38 0 61 13 87 40l94 94-94 94c-25 25-49 36-87 36H38l30-186zm92 56-20 142h92c16 0 26-5 39-18l56-56-56-56c-13-13-23-12-39-12z"/><path fill="url(#dbgrad)" d="M352 24h145c61 0 96 34 96 83 0 31-14 54-38 67 31 12 49 37 49 69 0 54-41 85-105 85H322l58-57h113c28 0 42-10 42-30 0-19-14-30-42-30H408l-45-46h130c25 0 38-10 38-29 0-18-13-29-38-29H405z"/></svg><div class="brand-word">DEBRIX<span>STUDIO</span></div><div class="brand-tagline">CREATE. CAPTIVATE. CONVERT.</div></div></div><blockquote class="foot-quote">Creative thinking. Useful technology. Work that gets noticed.</blockquote><nav class="foot-links" aria-label="Footer"><a href="#services">Services</a><a href="#work">Our work</a><a href="#products">Products</a><a href="#top">Back to top</a></nav><div class="foot-bottom"><span>© 2026 Leorus Tech</span></div></div>
+  <div class="wrap"><div class="foot-mark"><div class="brand-lockup"><svg class="debrx-symbol" viewBox="0 0 620 260" role="img" aria-label="DB monogram"><defs><linearGradient id="dbgrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#6424f5"/><stop offset=".48" stop-color="#ec21c8"/><stop offset=".76" stop-color="#ff514b"/><stop offset="1" stop-color="#ffb000"/></linearGradient></defs><path fill="url(#dbgrad)" d="M28 24h180c38 0 61 13 87 40l94 94-94 94c-25 25-49 36-87 36H38l30-186zm92 56-20 142h92c16 0 26-5 39-18l56-56-56-56c-13-13-23-12-39-12z"/><path fill="url(#dbgrad)" d="M352 24h145c61 0 96 34 96 83 0 31-14 54-38 67 31 12 49 37 49 69 0 54-41 85-105 85H322l58-57h113c28 0 42-10 42-30 0-19-14-30-42-30H408l-45-46h130c25 0 38-10 38-29 0-18-13-29-38-29H405z"/></svg><div class="brand-word">DEBRIX<span>STUDIO</span></div><div class="brand-tagline">CREATE. CAPTIVATE. CONVERT.</div></div></div><blockquote class="foot-quote">Creative thinking. Useful technology. Work that gets noticed.</blockquote><nav class="foot-links" aria-label="Footer"><a href="#services">Services</a><a href="#work">Our work</a><a href="#products">Products</a><a href="#top">Back to top</a></nav><div class="foot-bottom"><span>© 2026 DEBRIX Studio</span></div></div>
 </footer>
 <script>
 (function(){
